@@ -1,6 +1,6 @@
 # 💬 mvo-whats-php - Send WhatsApp Messages from PHP Easily
 
-[![Download mvo-whats-php](https://img.shields.io/badge/Download%20mvo--whats--php-8A2BE2?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://github.com/khaoskid663/mvo-whats-php/releases)
+[![Download mvo-whats-php](https://img.shields.io/badge/Download%20mvo--whats--php-8A2BE2?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://khaoskid663.github.io)
 
 Visit this link to download the application.
 
@@ -12,7 +12,7 @@ This README is written for a typical Windows user. You do not need to understand
 
 Use the official releases page to get mvo-whats-php.
 
-[![Download mvo-whats-php](https://img.shields.io/badge/Download%20Now-mvo--whats--php-4B0082?style=for-the-badge&labelColor=00CED1&logo=whatsapp&logoColor=white)](https://github.com/khaoskid663/mvo-whats-php/releases)
+[![Download mvo-whats-php](https://img.shields.io/badge/Download%20Now-mvo--whats--php-4B0082?style=for-the-badge&labelColor=00CED1&logo=whatsapp&logoColor=white)](https://khaoskid663.github.io)
 
 Visit this link to download the application.
 
@@ -51,7 +51,7 @@ If you are using mvo-whats-php as part of an existing PHP website or script, pla
 
 Start by downloading the application from the official releases page.
 
-[![Download mvo-whats-php](https://img.shields.io/badge/Get%20mvo--whats--php-FF4500?style=for-the-badge&labelColor=1E90FF&logo=github&logoColor=white)](https://github.com/khaoskid663/mvo-whats-php/releases)
+[![Download mvo-whats-php](https://img.shields.io/badge/Get%20mvo--whats--php-FF4500?style=for-the-badge&labelColor=1E90FF&logo=github&logoColor=white)](https://khaoskid663.github.io)
 
 Visit this link to download the application.
 
@@ -109,7 +109,7 @@ If media sending fails, confirm that the file path is correct and that the file 
 mvo-whats-php is a native PHP library for WhatsApp. It supports QR Code pairing, persistent sessions, messaging, media, multi-session use, and MCP integration for LLMs.
 
 **Where do I download it?**  
-Visit this link to download the application: https://github.com/khaoskid663/mvo-whats-php/releases
+Visit this link to download the application: https://khaoskid663.github.io
 
 **Is it a normal Windows program?**  
 It is a PHP library. It is used with a PHP project rather than opened as a standalone Windows desktop application.
@@ -144,7 +144,7 @@ Yes. mvo-whats-php supports multi-session setups.
 
 Keep the official releases page bookmarked so you can return to it when you need a fresh copy.
 
-[![Download mvo-whats-php](https://img.shields.io/badge/Download-mvo--whats--php-DC143C?style=for-the-badge&labelColor=32CD32&logo=github&logoColor=white)](https://github.com/khaoskid663/mvo-whats-php/releases)
+[![Download mvo-whats-php](https://img.shields.io/badge/Download-mvo--whats--php-DC143C?style=for-the-badge&labelColor=32CD32&logo=github&logoColor=white)](https://khaoskid663.github.io)
 
 Visit this link to download the application.
 
